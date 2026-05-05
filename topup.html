@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Up Game Murah</title>
+    <style>
+        /* Mewarnai Background Seluruh Halaman */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1b1b59; /* Warna biru gelap ala gaming */
+            color: white;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #45c3e9; /* Warna pink/merah terang untuk judul */
+        }
+
+        /* Container Utama */
+        .container {
+            background-color: #16213e;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* Styling Input */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            background-color: #0f3460;
+            color: white;
+            box-sizing: border-box; /* Agar padding tidak merusak lebar */
+        }
+
+        /* Grid Pilihan Diamond */
+        .grid-diamond {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .item-diamond {
+            background-color: #0f3460;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .item-diamond:hover {
+            border-color: #45ade9;
+            background-color: #1a1a2e;
+        }
+
+        .item-diamond span {
+            display: block;
+            font-size: 0.8em;
+            color: #ccc;
+        }
+
+        /* Tombol Beli */
+        .btn-beli {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background-color: #e94560;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1em;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .btn-beli:hover {
+            background-color: #ff2e63;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Chuze Store</h1>
+        <p>Top up aman, cepat, dan terpercaya</p>
+    </header>
+
+    <div class="container">
+        <!-- Input ID -->
+        <div class="form-group">
+            <label for="user-id">Masukkan User ID</label>
+            <input type="text" id="user-id" placeholder="Contoh: 12345678 (1234)">
+        </div>
+
+        <!-- Pilih Nominal -->
+        <label>Pilih Nominal Diamond</label>
+        <div class="grid-diamond">
+            <div class="item-diamond">
+                <b>50 Diamond</b>
+                <span>Rp 15.000</span>
+            </div>
+            <div class="item-diamond">
+                <b>100 Diamond</b>
+                <span>Rp 30.000</span>
+            </div>
+            <div class="item-diamond">
+                <b>250 Diamond</b>
+                <span>Rp 70.000</span>
+            </div>
+            <div class="item-diamond">
+                <b>500 Diamond</b>
+                <span>Rp 140.000</span>
+            </div>
+        </div>
+
+        <!-- Tombol -->
+        <button class="btn-beli">Beli Sekarang</button>
+    </div>
+
+</body>
+</html>
